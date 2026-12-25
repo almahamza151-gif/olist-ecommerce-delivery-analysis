@@ -77,6 +77,7 @@ olist-ecommerce-delivery-analysis/
 │
 ├── 01_olist_delivery_analysis.ipynb
 ├── olist_delivery_analysis.sql
+├── olist_delivery_performance_dashboard.pbix
 └── README.md
 ```
 
@@ -87,7 +88,14 @@ olist-ecommerce-delivery-analysis/
 - [x] Data validation
 - [x] Key findings identified
 - [x] Power BI dashboard documentation and final presentation
+      
+## Power BI Dashboard
 
+The interactive dashboard was developed in Power BI to explore delivery performance, late delivery trends, and delay categories.
+
+[Download the Power BI Dashboard](olist_delivery_performance_dashboard.pbix)
+
+To view the dashboard, download the `.pbix` file and open it using Power BI Desktop.
 ## Author
 
 Aspiring Data Analyst | Mathematics & Statistics | SQL | Python | Power BI
