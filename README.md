@@ -86,7 +86,7 @@ olist-ecommerce-delivery-analysis/
 - [x] Python analysis
 - [x] Data validation
 - [x] Key findings identified
-- [ ] Power BI dashboard documentation and final presentation
+- [x] Power BI dashboard documentation and final presentation
 
 ## Author
 
