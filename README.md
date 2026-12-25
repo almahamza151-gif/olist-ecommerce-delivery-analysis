@@ -96,6 +96,10 @@ The interactive dashboard was developed in Power BI to explore delivery performa
 [Download the Power BI Dashboard](olist_delivery_performance_dashboard.pbix)
 
 To view the dashboard, download the `.pbix` file and open it using Power BI Desktop.
+
+### Dashboard Preview
+
+![Olist Delivery Performance Dashboard](olist_delivery_dashboard.png)
 ## Author
 
 Aspiring Data Analyst | Mathematics & Statistics | SQL | Python | Power BI
